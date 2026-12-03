@@ -1,0 +1,7 @@
+n=10    sort=   0.020ms knap=   0.177ms route=   0.129ms | dijkstra heap=  0.006ms naive=  0.023ms
+n=50    sort=   0.071ms knap=   0.707ms route=   0.363ms | dijkstra heap=  0.019ms naive=  0.053ms
+n=100   sort=   0.174ms knap=   1.621ms route=   1.208ms | dijkstra heap=  0.044ms naive=  0.166ms
+n=250   sort=   0.422ms knap=   3.689ms route=   4.909ms | dijkstra heap=  0.116ms naive=  0.725ms
+n=500   sort=   0.947ms knap=  15.197ms route=  21.279ms | dijkstra heap=  0.414ms naive=  4.474ms
+n=1000  sort=   3.935ms knap=  30.376ms route=  60.546ms | dijkstra heap=  0.721ms naive= 10.798ms
+Charts saved to charts/

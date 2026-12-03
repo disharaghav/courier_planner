@@ -1,0 +1,31 @@
+
+======================================================================
+[LARGE] Phase 2a - Parcels sorted by deadline/priority (merge sort)
+======================================================================
+  P81  w=10 kg prio=10 deadline=1 h dest=N62
+  P67  w=12 kg prio=9  deadline=1 h dest=N98
+  P443 w=1  kg prio=9  deadline=1 h dest=N52
+  P451 w=8  kg prio=9  deadline=1 h dest=N49
+  P166 w=5  kg prio=8  deadline=1 h dest=N34
+  P208 w=15 kg prio=8  deadline=1 h dest=N38
+  P303 w=6  kg prio=8  deadline=1 h dest=N81
+  P488 w=13 kg prio=7  deadline=1 h dest=N56
+  P34  w=7  kg prio=6  deadline=1 h dest=N60
+  P129 w=12 kg prio=6  deadline=1 h dest=N44
+  ... (490 more)
+
+======================================================================
+[LARGE] Phase 2b - Knapsack DP (capacity 40 kg)
+======================================================================
+
+Best total priority value : 233
+Parcels selected (29)   : ['P443', 'P190', 'P312', 'P289', 'P10', 'P265', 'P470', 'P165', 'P301', 'P317', 'P131', 'P224', 'P248', 'P6', 'P23', 'P86', 'P76', 'P176', 'P231', 'P311', 'P373', 'P181', 'P359', 'P294', 'P344', 'P374', 'P147', 'P399', 'P309']
+Load                      : 40/40 kg
+
+======================================================================
+[LARGE] Phase 3 - Route (Dijkstra + nearest-neighbour TSP)
+======================================================================
+Delivery points to visit  : [8, 9, 19, 21, 22, 26, 31, 34, 38, 42, 48, 50, 52, 53, 54, 55, 61, 67, 71, 80, 81, 89, 92, 93, 96, 106, 110, 112]
+Visit order               : N0 -> N71 -> N31 -> N9 -> N22 -> N89 -> N48 -> N8 -> N55 -> N80 -> N93 -> N110 -> N106 -> N26 -> N34 -> N96 -> N19 -> N38 -> N42 -> N52 -> N54 -> N92 -> N21 -> N67 -> N53 -> N112 -> N50 -> N81 -> N61 -> N0
+Full road path            : N0 -> N1 -> N71 -> N28 -> N31 -> N28 -> N60 -> N10 -> N9 -> N10 -> N22 -> N10 -> N9 -> N65 -> N58 -> N89 -> N58 -> N15 -> N48 -> N0 -> N1 -> N8 -> N20 -> N62 -> N55 -> N90 -> N80 -> N93 -> N110 -> N35 -> N106 -> N26 -> N106 -> N4 -> N34 -> N4 -> N5 -> N96 -> N19 -> N96 -> N38 -> N96 -> N5 -> N3 -> N42 -> N3 -> N52 -> N54 -> N114 -> N92 -> N21 -> N6 -> N14 -> N113 -> N98 -> N67 -> N98 -> N113 -> N53 -> N59 -> N66 -> N33 -> N112 -> N17 -> N50 -> N16 -> N81 -> N16 -> N55 -> N3 -> N0 -> N61 -> N0
+Total route length        : 577 km

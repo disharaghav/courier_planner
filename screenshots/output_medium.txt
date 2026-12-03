@@ -1,0 +1,31 @@
+
+======================================================================
+[MEDIUM] Phase 2a - Parcels sorted by deadline/priority (merge sort)
+======================================================================
+  P81  w=10 kg prio=10 deadline=1 h dest=N16
+  P67  w=12 kg prio=9  deadline=1 h dest=N25
+  P34  w=7  kg prio=6  deadline=1 h dest=N15
+  P44  w=11 kg prio=4  deadline=1 h dest=N16
+  P95  w=4  kg prio=4  deadline=1 h dest=N9
+  P88  w=3  kg prio=3  deadline=1 h dest=N5
+  P92  w=9  kg prio=3  deadline=1 h dest=N1
+  P3   w=6  kg prio=10 deadline=2 h dest=N17
+  P8   w=11 kg prio=10 deadline=2 h dest=N19
+  P6   w=9  kg prio=7  deadline=2 h dest=N27
+  ... (90 more)
+
+======================================================================
+[MEDIUM] Phase 2b - Knapsack DP (capacity 40 kg)
+======================================================================
+
+Best total priority value : 107
+Parcels selected (16)   : ['P3', 'P10', 'P58', 'P77', 'P66', 'P39', 'P23', 'P86', 'P54', 'P30', 'P76', 'P69', 'P71', 'P2', 'P55', 'P85']
+Load                      : 40/40 kg
+
+======================================================================
+[MEDIUM] Phase 3 - Route (Dijkstra + nearest-neighbour TSP)
+======================================================================
+Delivery points to visit  : [2, 4, 5, 6, 9, 10, 11, 12, 13, 15, 17, 18, 20, 23, 25]
+Visit order               : N0 -> N17 -> N2 -> N23 -> N25 -> N11 -> N5 -> N4 -> N6 -> N20 -> N10 -> N9 -> N15 -> N13 -> N12 -> N18 -> N0
+Full road path            : N0 -> N7 -> N27 -> N17 -> N2 -> N23 -> N21 -> N25 -> N11 -> N5 -> N4 -> N6 -> N20 -> N10 -> N9 -> N10 -> N15 -> N10 -> N9 -> N13 -> N9 -> N10 -> N12 -> N14 -> N6 -> N18 -> N5 -> N4 -> N0
+Total route length        : 259 km
